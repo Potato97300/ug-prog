@@ -2,12 +2,12 @@
 
 void ft_print(void)
 {
-    write(1, "Une citation\n", 13);
+    write(1, "truc bien\n", 11);
 }
 
-void ft_print_more(int number)
+void ft_print_more()
 {
-    for (int i = 0; i < number; i++)
+    for (int i = 0; i < 3; i++)
     {
         ft_print();
     }
