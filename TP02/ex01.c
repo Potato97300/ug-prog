@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <unistd.h>
 
 void ft_print_more(int number)
 {
@@ -7,7 +7,7 @@ void ft_print_more(int number)
     i = 0;
     while (i < number)
     {
-        printf("La vie est hrrible\n");
+        write(1, "La vie est horrible!\n", 19);
         i++;
     }
 }
