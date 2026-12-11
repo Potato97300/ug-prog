@@ -1,14 +1,13 @@
-#include <unistd.h>
+#include <stdio.h>
 
-void ft_print(void)
+void ft_print_more(int number)
 {
-    write(1, "truc bien\n", 11);
-}
+    int i;
 
-void ft_print_more()
-{
-    for (int i = 0; i < 3; i++)
+    i = 0;
+    while (i < number)
     {
-        ft_print();
+        printf("La vie est hrrible\n");
+        i++;
     }
 }
